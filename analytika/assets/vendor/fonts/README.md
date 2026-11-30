@@ -11,3 +11,5 @@ Instrument Serif was tried first and dropped: Impeccable's detector flags it as 
 
 - `archivo-variable-latin-wdth-normal.woff2`: Archivo as a variable font with weight and width axes (`@fontsource-variable/archivo` 5, `archivo-OFL.txt`), the condensed headings of the round 12 report page. Instrument Sans (the reference's face) was tried first and dropped: the detector flags it as overused.
 - `space-mono-latin-400-normal.woff2`: Space Mono Regular (`space-mono-OFL.txt`), the small labels of the round 12 report page.
+- `newsreader-latin-wght-normal.woff2`: Newsreader as a variable font, weight axis (`@fontsource-variable/newsreader`, `newsreader-OFL.txt`), the light serif of the round 15 Oslo-lys page (weight 300 for the big words).
+- `schibsted-grotesk-latin-wght-normal.woff2`: Schibsted Grotesk as a variable font, weight axis (`@fontsource-variable/schibsted-grotesk`, `schibsted-grotesk-OFL.txt`), the small sans of the same page.
